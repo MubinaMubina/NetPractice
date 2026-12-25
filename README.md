@@ -10,7 +10,7 @@ The goal is to make every network work by editing only the unshaded fields of th
 - the **subnet mask** of each interface,
 - the **routing table** of each host and router (destination network => gateway).
 
-The networks are fictitious and simulated. No real network is configured. The project covers 10 levels of increasing difficulty, and the exported configuration of each solved level is submitted in this repository.
+The networks are fictitious and simulated. No real network is configured. The project covers 10 levels of increasing difficulty, and the exported configuration of each solved level is included in this repository.
 
 ### Concepts practised
 
@@ -24,7 +24,7 @@ The networks are fictitious and simulated. No real network is configured. The pr
 
 ### 1. Run the training interface
 
-1. Download the archive attached to the project page and extract it into a folder.
+1. Open the `net_practice` folder of this repository.
 2. In that folder, run:
 
    ```sh
@@ -42,23 +42,21 @@ The networks are fictitious and simulated. No real network is configured. The pr
 
 ### 2. Solve the levels
 
-1. In the **Training** tab, enter your intranet login (`mmubina`). This is required, because the configuration is generated and checked for this login.
+1. In the **Training** tab, enter a login (`mmubina` here). This is required, because the configuration is generated and checked for this login.
 2. Edit the unshaded fields until the goals at the top of the page are met.
 3. Click **Check again** to verify your configuration. The log at the bottom of the page explains what is wrong (missing gateway, invalid IP, no matching route, etc.).
 4. Click **Next level** once the level is solved.
 
-The **Evaluation** tab generates random levels and is useful to rehearse for the defense.
+The **Evaluation** tab generates random levels and is useful for extra practice.
 
 ### 3. Export the configurations
 
 After solving each level, and **before** moving to the next one, click **Get my config** to download the configuration file for that level.
 
-### 4. Submission requirements
+### 4. Repository contents
 
-- **10 exported configuration files (one per level) must be placed at the root of this repository.**
-- This `README.md` must also be at the root of the repository.
-- Only the content of the repository is evaluated during the defense.
-- During the defense, 3 random levels must be solved within a limited time, without external tools (a simple calculator such as `bc` is tolerated).
+- `level1.json` to `level10.json`: the exported configuration of each solved level.
+- `net_practice/`: the training interface.
 
 ## Resources
 
@@ -84,8 +82,8 @@ After solving each level, and **before** moving to the next one, click **Get my 
 
 AI (Claude) was used for:
 
-- Summarising the project subject and explaining what has to be done and submitted.
+- Summarising the project requirements and explaining what has to be done.
 - Explaining networking concepts (subnet masks, gateways, routing) so that they could be studied and then understood without the tool.
 - Drafting the structure of this README.
 
-AI was **not** used to solve the levels or to produce the exported configuration files. The configurations were worked out by hand in the training interface, since the defense requires solving random levels without external tools. All AI-generated text was reviewed, and everything submitted can be explained by its author.
+AI was **not** used to solve the levels or to produce the exported configuration files. The configurations were worked out by hand in the training interface. All AI-generated text was reviewed, and everything in this repository can be explained by its author.
