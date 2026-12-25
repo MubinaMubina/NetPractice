@@ -24,7 +24,7 @@ The networks are fictitious and simulated. No real network is configured. The pr
 
 ### 1. Run the training interface
 
-1. Open the `net_practice` folder of this repository.
+1. Open the folder of the NetPractice training interface.
 2. In that folder, run:
 
    ```sh
@@ -56,7 +56,7 @@ After solving each level, and **before** moving to the next one, click **Get my 
 ### 4. Repository contents
 
 - `level1.json` to `level10.json`: the exported configuration of each solved level.
-- `net_practice/`: the training interface.
+- `net_practice/` and `net_practice.1.9.tgz`: the training interface, which is third-party software with its own licence (`net_practice/License`).
 
 ## Resources
 
